@@ -1,19 +1,17 @@
 {
     "information_for_contributors": [
-        "This file is part of Visual Studio Code language extension for Boost.Jam - http://boost.org/build/",
+        "This file is part of Visual Studio Code language extension for B2 - https://www.bfgroup.xyz/b2/",
         "This file contains language grammar for Boost.Jam syntax highlighting.",
         "Thus file was written from scratch by Mateusz Loskot <mateusz@loskot.net>.",
-        "The extension is developed at https://github.com/mloskot/vscode-boost-jam.",
+        "The extension is developed at https://github.com/bfgroup/b2-vscode.",
         "If you want to provide a fix or improvement, awesome!",
         "Please create a pull request against the git repository at GitHub."
     ],
-    "version": "0.0.2",
+    "version": "0.1.0",
     "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
     "name": "Boost.Jam",
     "scopeName": "source.bjam",
-    "fileTypes": [
-        "jam"
-    ],
+    "fileTypes": ["jam"],
     "patterns": [
         {
             "name": "comment.block.bjam",

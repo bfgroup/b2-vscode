@@ -1,60 +1,62 @@
 {
-    "name": "vscode-boost-jam",
-    "displayName": "Boost.Jam",
-    "description": "Syntax highlighting for Boost.Jam language in Visual Studio Code",
-    "version": "0.0.2",
-    "publisher": "mloskot",
-    "author": {
-        "name": "Mateusz Łoskot"
-    },
-    "license": "SEE LICENSE IN LICENSE.txt",
-    "repository": {
-        "type": "git",
-        "url": "https://github.com/mloskot/vscode-boost-jam.git"
-    },
-    "bugs": {
-        "url": "https://github.com/mloskot/vscode-boost-jam.git",
-        "email": "mateusz@loskot.net"
-    },
-    "homepage": "https://github.com/mloskot/vscode-boost-jam/blob/master/README.md",
-    "keywords": [
-        "jam",
-        "jamfile",
-        "boost.jam",
-        "boost.build",
-        "boost"
-    ],
-    "engines": {
-        "vscode": "^1.27.0"
-    },
-    "categories": [
-        "Programming Languages"
-    ],
-    "contributes": {
-        "languages": [
-            {
-                "id": "bjam",
-                "aliases": [
-                    "Boost.Jam",
-                    "bjam"
-                ],
-                "extensions": [
-                    ".jam"
-                ],
-                "filenames": [
-                    "Jamfile",
-                    "Jamfile.v2",
-                    "Jamroot"
-                ],
-                "configuration": "./language-configuration.json"
-            }
+  "name": "b2-vscode",
+  "pricing": "Free",
+  "displayName": "B2",
+  "description": "B2, build system, support for Visual Studio Code",
+  "version": "0.1.0",
+  "icon": "images/icon256.png",
+  "publisher": "bfgroup",
+  "author": {
+    "name": "Build Frameworks Group"
+  },
+  "license": "SEE LICENSE IN LICENSE.txt",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/bfgroup/b2-vscode.git"
+  },
+  "bugs": {
+    "url": "https://github.com/bfgroup/b2-vscode/issues"
+  },
+  "homepage": "https://github.com/bfgroup/b2-vscode/",
+  "keywords": [
+    "b2",
+    "jam",
+    "jamfile",
+    "boost.jam",
+    "boost.build",
+    "boost"
+  ],
+  "engines": {
+    "vscode": "^1.27.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [
+      {
+        "id": "bjam",
+        "aliases": [
+          "Boost.Jam",
+          "bjam"
         ],
-        "grammars": [
-            {
-                "language": "bjam",
-                "scopeName": "source.bjam",
-                "path": "./syntaxes/bjam.tmLanguage.json"
-            }
-        ]
-    }
+        "extensions": [
+          ".jam"
+        ],
+        "filenames": [
+          "Jamfile",
+          "Jamfile.v2",
+          "Jamroot"
+        ],
+        "configuration": "./language-configuration.json"
+      }
+    ],
+    "grammars": [
+      {
+        "language": "bjam",
+        "scopeName": "source.bjam",
+        "path": "./syntaxes/bjam.tmLanguage.json"
+      }
+    ]
+  }
 }
